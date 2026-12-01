@@ -50,7 +50,7 @@ export default function About() {
           </p>
           <p>
             As I go through college, I hope to continue to learn the
-            engineering/coding skills necessary to do meaningful work post-graduation. This is a test
+            engineering/coding skills necessary to do meaningful work post-graduation.
           </p>
         </div>
         <figure className={styles.figure}>
