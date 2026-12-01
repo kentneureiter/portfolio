@@ -29,8 +29,8 @@ export type Project = {
   slug: string // URL: /projects/<slug>
   title: string
   tagline: string // one line shown on the card hover + detail header
-  role: string
-  when: string
+  role?: string
+  when?: string
   status?: string
   stack: (string | StackGroup)[] // plain chips, or grouped rows like { group: 'Backend', items: [...] }
   overview?: string[] // paragraphs
@@ -48,9 +48,8 @@ export const PROJECTS: Project[] = [
     slug: 'mars-rover',
     title: 'Mars Rover',
     tagline: 'Software for Lehigh Space Initiative’s University Rover Challenge rover.',
-    role: 'Software lead, Lehigh Space Initiative',
+    role: 'Software team lead, Lehigh Space Initiative',
     when: 'October 2025 – present',
-    status: 'Ongoing',
     stack: ['ROS2', 'Python', 'Nav2', 'C++', 'Jetson', 'LiDAR', 'GPS', 'IMU'],
     overview: [
       'Lehigh’s Mars rover team competes in the [University Rover Challenge](https://urc.marssociety.org/). I have worked across the electrical and software sub-teams and am now focused on the autonomous driving software and the state machine.',
@@ -92,7 +91,6 @@ export const PROJECTS: Project[] = [
     slug: 'resonance-news',
     title: 'Resonance News',
     tagline: 'A personalized daily news briefing for college students.',
-    role: 'Co-founder, backend lead',
     when: 'March 2026 – present',
     status: 'Live',
     stack: [
@@ -195,10 +193,9 @@ export const PROJECTS: Project[] = [
     slug: 'raiseit',
     title: 'RaiseIt',
     tagline: 'Computer vision that spots raised hands so no question in lecture goes unseen.',
-    role: 'Co-creator',
-    when: 'February 2025 – present',
-    status: 'Ongoing',
+    when: 'February 2025 – May 2026',
     stack: [
+      
       { group: 'Vision / ML', items: ['YOLOv8n-pose', 'ONNX Runtime', 'TensorRT (in progress)', 'ByteTrack (via supervision)', 'OpenCV', 'NumPy'] },
       { group: 'Hardware', items: ['Jetson Orin Nano Super', 'Raspberry Pi 5', 'Logitech Brio 4K'] },
       { group: 'Deployment', items: ['Linux (Ubuntu 24.04 / JetPack)', 'systemd', 'Python venv'] },
@@ -309,8 +306,7 @@ export const PROJECTS: Project[] = [
     title: 'BINA Lab',
     tagline: 'A 3D vision-language model for assessing disaster damage from aerial point clouds.',
     role: 'Undergraduate researcher, under Prof. Rahnemoonfar',
-    when: 'TODO: Summer 2026 – present',
-    status: 'Ongoing',
+    when: 'Summer 2026',
     stack: ['UAV point clouds', 'Vision-language models', 'VQA', 'TODO: annotation tools / Python libs'],
     overview: [
       'At Lehigh’s BINA Lab I contribute to a 3D vision-language model project for aerial disaster assessment. The model answers questions about damage using point clouds captured by UAVs.',
@@ -327,7 +323,7 @@ export const PROJECTS: Project[] = [
         solution: 'Independently proposed using Google Street View imagery as a pre-disaster reference, while flagging its licensing constraints.',
       },
     ],
-    outcome: ['TODO: paper status / acknowledgement once published'],
+    outcome: ['acknowledged in the paper and was published in fall of 2026'],
     links: [],
   },
   {
@@ -335,8 +331,7 @@ export const PROJECTS: Project[] = [
     title: 'TurtleSim PID',
     tagline: 'A PID controller in ROS2',
     role: 'Solo project',
-    when: '2026',
-    status: 'In progress',
+    when: 'summer 2026',
     stack: ['ROS2 Jazzy', 'Python', 'Jetson Orin Nano', 'Ubuntu 24.04'],
     sections: [
       {
